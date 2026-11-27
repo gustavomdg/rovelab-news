@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-11-25T23:27:24.710Z
+// Last updated: 2026-11-27T23:11:04.045Z
 
 export interface NewsItem {
   slug: string;
@@ -18,55 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `egypt-road-accident-kills-at-least-31-in-greater-cairo-bloomberg`,
+    slug: `jailed-brazil-beach-soccer-star-drawn-into-russia-us-sp-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Egypt Road Accident Kills at Least 31 in Greater Cairo`,
-    summary: `At least 31 people were killed in Greater Cairo after a truck carrying petroleum products caught fire in one Egypt’s deadliest road accidents in…`,
+    title: `Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute`,
+    summary: `A Brazilian beach soccer star has become an unlikely bargaining chip in a dispute over an alleged Russian spy who has been sought by both Moscow and…`,
     body: [
-      `At least 31 people were killed in Greater Cairo after a truck carrying petroleum products caught fire in one Egypt’s deadliest road accidents in years.`,
+      `A Brazilian beach soccer star has become an unlikely bargaining chip in a dispute over an alleged Russian spy who has been sought by both Moscow and Washington.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Nov 25, 2026`,
+    date: `Nov 27, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-11-25/egypt-road-accident-kills-at-least-30-in-greater-cairo`,
+    url: `https://www.bloomberg.com/news/articles/2026-11-27/jailed-brazil-beach-soccer-star-drawn-into-russia-us-spy-dispute`,
   },
   {
-    slug: `stock-market-today-stocks-pare-losses-as-tech-selloff-e-wsj`,
+    slug: `tech-stocks-jump-as-investors-take-a-break-from-ai-jitt-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market Today: Stocks Pare Losses as Tech Selloff Eases`,
-    summary: `Nasdaq tumbles; Nvidia and Micron…`,
+    title: `Tech Stocks Jump as Investors Take a Break From AI Jitters`,
+    summary: `The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week…`,
     body: [
-      `Nasdaq tumbles; Nvidia and Micron slump`,
+      `The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week strong.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Nov 25, 2026`,
+    date: `Nov 27, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-25-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main`,
   },
   {
-    slug: `future-of-stellantis-brampton-plant-remains-in-limbo-as-globe-mail`,
+    slug: `hoopp-names-shrirang-apte-as-chief-investment-officer-a-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `Future of Stellantis Brampton plant remains in limbo as parties agree to more talks`,
-    summary: `Automaker, union, provincial and federal governments discuss plant, which has been sold to armoured vehicle maker…`,
+    title: `HOOPP names Shrirang Apte as chief investment officer as Wissell announces retirement`,
+    summary: `Leadership change comes as pension plan evolves how it builds its investment…`,
     body: [
-      `Automaker, union, provincial and federal governments discuss plant, which has been sold to armoured vehicle maker Roshel`,
+      `Leadership change comes as pension plan evolves how it builds its investment portfolio`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Nov 25, 2026`,
+    date: `Nov 27, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-melanie-joly-meeting-with-stellantis-brampton-plant/`,
+    url: `https://www.theglobeandmail.com/business/article-hoopp-names-shrirang-apte-cio-as-wissell-announces-retirement/`,
   },
 ];
 
