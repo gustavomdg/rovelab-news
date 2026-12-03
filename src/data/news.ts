@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-01T05:27:50.021Z
+// Last updated: 2026-12-03T16:59:34.823Z
 
 export interface NewsItem {
   slug: string;
@@ -18,56 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `copper-rises-after-posting-biggest-monthly-decline-in-1-bloomberg`,
+    slug: `scottish-government-confirms-plans-for-debut-bond-sale-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Copper Rises After Posting Biggest Monthly Decline in 15 Years`,
-    summary: `Copper rose as the dollar softened and momentum returned to the artificial intelligence trade, giving the metal a more positive start to December after its worst month since…`,
+    title: `Scottish Government Confirms Plans for Debut Bond Sale by April`,
+    summary: `The Scottish government reiterated plans to kick off its first sale of bonds before…`,
     body: [
-      `Copper rose as the dollar softened and momentum returned to the artificial intelligence trade, giving the metal a more positive start to December after its worst month since 2011.`,
+      `The Scottish government reiterated plans to kick off its first sale of bonds before April.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 1, 2026`,
+    date: `Dec 3, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-03/scottish-government-confirms-plans-for-debut-bond-sale-by-april`,
   },
   {
-    slug: `stock-market-news-nov-30-2026-tech-stocks-keep-moving-h-wsj`,
+    slug: `stock-market-today-bitcoin-slides-on-worries-ai-could-c-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher`,
-    summary: `Nasdaq climbs after last week&apos;s rally, Anthropic shares…`,
+    title: `Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto`,
+    summary: `Stocks mostly in the red as rebound stalls; Nvidia shares slip as Jensen Huang…`,
     body: [
-      `Nasdaq climbs after last week&apos;s rally, Anthropic shares jump`,
+      `Stocks mostly in the red as rebound stalls; Nvidia shares slip as Jensen Huang testifies`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Nov 30, 2026`,
+    date: `Dec 3, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main`,
   },
   {
-    slug: `how-should-you-invest-for-2027-ask-economist-and-market-globe-mail`,
+    slug: `jensen-huang-admits-computers-with-nvidia-chips-may-hav-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `How should you invest for 2027? Ask economist and market strategist David Rosenberg`,
-    summary: `On Dec. 3 at 2 p.m. ET, Rosenberg will share his market views for what next year will bring and answer reader questions on how to prepare portfolios right…`,
+    title: `Jensen Huang admits computers with Nvidia chips may have been smuggled to China`,
+    summary: `CEO testifying publicly for the first time since reinstatement, with lawmakers pressing him on affair with alleged Chinese…`,
     body: [
-      `On Dec.  3 at 2 p.`,
-      `m.`,
+      `CEO testifying publicly for the first time since reinstatement, with lawmakers pressing him on affair with alleged Chinese spy`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Nov 30, 2026`,
+    date: `Dec 3, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/investing/markets/article-david-rosenberg-invest-in-2027-reader-questions/`,
+    url: `https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-testify-ai-chip-exports/`,
   },
 ];
 
