@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-03T16:59:34.823Z
+// Last updated: 2026-12-04T22:17:40.402Z
 
 export interface NewsItem {
   slug: string;
@@ -18,55 +18,56 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `scottish-government-confirms-plans-for-debut-bond-sale-bloomberg`,
+    slug: `us-stocks-tumble-as-ai-trade-jitters-intensify-nvidia-s-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Scottish Government Confirms Plans for Debut Bond Sale by April`,
-    summary: `The Scottish government reiterated plans to kick off its first sale of bonds before…`,
+    title: `US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides`,
+    summary: `US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major…`,
     body: [
-      `The Scottish government reiterated plans to kick off its first sale of bonds before April.`,
+      `US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp.`,
+      `weighed on major indexes.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 3, 2026`,
+    date: `Dec 4, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-12-03/scottish-government-confirms-plans-for-debut-bond-sale-by-april`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report`,
   },
   {
-    slug: `stock-market-today-bitcoin-slides-on-worries-ai-could-c-wsj`,
+    slug: `stock-market-today-nvidia-shares-lead-renewed-slide-in-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto`,
-    summary: `Stocks mostly in the red as rebound stalls; Nvidia shares slip as Jensen Huang…`,
+    title: `Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Stocks`,
+    summary: `AI chip giant delays SEC filing; Bitcoin dives below…`,
     body: [
-      `Stocks mostly in the red as rebound stalls; Nvidia shares slip as Jensen Huang testifies`,
+      `AI chip giant delays SEC filing; Bitcoin dives below $50,000`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 3, 2026`,
+    date: `Dec 4, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main`,
   },
   {
-    slug: `jensen-huang-admits-computers-with-nvidia-chips-may-hav-globe-mail`,
+    slug: `whats-behind-bank-of-canadas-hawkish-turn-a-new-economi-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `Jensen Huang admits computers with Nvidia chips may have been smuggled to China`,
-    summary: `CEO testifying publicly for the first time since reinstatement, with lawmakers pressing him on affair with alleged Chinese…`,
+    title: `What’s behind Bank of Canada’s hawkish turn? A new economic model and playbook`,
+    summary: `The central bank is expected to raise its key rate again on Wednesday as it rethinks its approach to monetary…`,
     body: [
-      `CEO testifying publicly for the first time since reinstatement, with lawmakers pressing him on affair with alleged Chinese spy`,
+      `The central bank is expected to raise its key rate again on Wednesday as it rethinks its approach to monetary policy`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 3, 2026`,
+    date: `Dec 4, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-testify-ai-chip-exports/`,
+    url: `https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rates-forecasting-model-economy-energy-prices/`,
   },
 ];
 
