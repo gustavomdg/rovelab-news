@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-08T03:57:52.629Z
+// Last updated: 2026-12-10T05:26:54.234Z
 
 export interface NewsItem {
   slug: string;
@@ -18,56 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `nasdaq-futures-rise-as-ai-trade-steadies-oil-dips-marke-bloomberg`,
+    slug: `boj-risks-fueling-yen-weakness-as-intervention-worries-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap`,
-    summary: `Nasdaq futures edged higher, and Nvidia Corp. shares rallied in overnight trading, as investors reassessed the AI trade after two days of selling fueled by turmoil at the…`,
+    title: `BOJ Risks Fueling Yen Weakness as Intervention Worries Grow`,
+    summary: `The yen risks weakening further against the dollar if the Bank of Japan fails to deliver a hawkish outlook next week, raising the prospect of renewed currency…`,
     body: [
-      `Nasdaq futures edged higher, and Nvidia Corp.`,
-      `shares rallied in overnight trading, as investors reassessed the AI trade after two days of selling fueled by turmoil at the chipmaker.`,
+      `The yen risks weakening further against the dollar if the Bank of Japan fails to deliver a hawkish outlook next week, raising the prospect of renewed currency intervention.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 7, 2026`,
+    date: `Dec 10, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow`,
   },
   {
-    slug: `stock-market-news-dec-7-2026-tesla-shares-slide-after-s-wsj`,
+    slug: `stock-market-news-dec-9-2026-warsh-defends-fed-inflatio-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market News Dec. 7, 2026: Tesla Shares Slide After SpaceX Merger Talks End`,
-    summary: `Nasdaq drops; Nvidia slumps at start of another testing…`,
+    title: `Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike`,
+    summary: `Stocks pare losses as investors turn focus to central bank&apos;s plans for…`,
     body: [
-      `Nasdaq drops; Nvidia slumps at start of another testing week`,
+      `Stocks pare losses as investors turn focus to central bank&apos;s plans for 2027`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 7, 2026`,
+    date: `Dec 9, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main`,
   },
   {
-    slug: `investor-pressure-could-force-barrick-to-sell-pakistan-globe-mail`,
+    slug: `canadas-rental-vacancy-rate-reaches-1990s-levels-cmhc-r-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `Investor pressure could force Barrick to sell Pakistan project after deadly attack, analysts say`,
-    summary: `Toronto-based mining company owns half of the copper and gold project in an area threatened by insurgents for…`,
+    title: `Canada’s rental vacancy rate reaches 1990s levels, CMHC report shows`,
+    summary: `Despite softer conditions, affordability has yet to improve for many low-income renters, CMHC deputy chief economist…`,
     body: [
-      `Toronto-based mining company owns half of the copper and gold project in an area threatened by insurgents for years`,
+      `Despite softer conditions, affordability has yet to improve for many low-income renters, CMHC deputy chief economist says`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 8, 2026`,
+    date: `Dec 9, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-barrick-mining-pakistan-attack-reko-diq-project-december-7/`,
+    url: `https://www.theglobeandmail.com/investing/personal-finance/article-canadas-rental-vacancy-rate-reaches-1990s-levels-cmhc-report-shows/`,
   },
 ];
 
