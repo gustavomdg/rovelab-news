@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-12T07:22:22.421Z
+// Last updated: 2026-12-15T11:48:42.902Z
 
 export interface NewsItem {
   slug: string;
@@ -18,55 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `serbia-defense-factory-blasts-injure-many-force-evacuat-bloomberg`,
+    slug: `rba-sold-nearly-half-of-gold-holdings-first-sale-since-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Serbia Defense Factory Blasts Injure Many, Force Evacuations`,
-    summary: `A series of explosions at a defense factory in Serbia near Belgrade injured scores of people and prompted the evacuation of thousands, an Interior Ministry official…`,
+    title: `RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997`,
+    summary: `Australia’s central bank offloaded about 36 metric tons of gold in recent months, a little under half of its holdings, marking its first sale in almost 30…`,
     body: [
-      `A series of explosions at a defense factory in Serbia near Belgrade injured scores of people and prompted the evacuation of thousands, an Interior Ministry official said.`,
+      `Australia’s central bank offloaded about 36 metric tons of gold in recent months, a little under half of its holdings, marking its first sale in almost 30 years.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 12, 2026`,
+    date: `Dec 14, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings`,
   },
   {
-    slug: `stock-market-news-dec-11-2026-nasdaq-rises-but-stocks-f-wsj`,
+    slug: `stock-market-today-oracle-earnings-give-stock-futures-a-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week`,
-    summary: `Oil slumps on weak…`,
+    title: `Stock Market Today: Oracle Earnings Give Stock Futures a Lift`,
+    summary: `Results reassured on AI compute demand from Big…`,
     body: [
-      `Oil slumps on weak demand`,
+      `Results reassured on AI compute demand from Big Tech`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 11, 2026`,
+    date: `Dec 15, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main`,
   },
   {
-    slug: `cancelled-condo-projects-leave-pockets-of-wasteland-aro-globe-mail`,
+    slug: `business-brief-idle-money-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `Cancelled condo projects leave pockets of wasteland around Toronto, Vancouver in their wake`,
-    summary: `Failed development sites are unsettling residents and hurting local…`,
+    title: `Business Brief: Idle money`,
+    summary: `What Ottawa’s deal pays for, what it requires, and who’s…`,
     body: [
-      `Failed development sites are unsettling residents and hurting local businesses`,
+      `What Ottawa’s deal pays for, what it requires, and who’s objecting`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 11, 2026`,
+    date: `Dec 15, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-condo-graveyard-cancelled-projects-vancouver-toronto/`,
+    url: `https://www.theglobeandmail.com/business/article-business-brief-idle-money/`,
   },
 ];
 
