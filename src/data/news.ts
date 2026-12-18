@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-16T22:29:07.448Z
+// Last updated: 2026-12-18T19:27:56.510Z
 
 export interface NewsItem {
   slug: string;
@@ -18,56 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `27-best-places-in-the-world-to-visit-in-2027-bloomberg`,
+    slug: `copper-retreats-after-rally-as-demand-concerns-persist-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `27 Best Places in the World to Visit in 2027`,
-    summary: `What makes a trip worth taking? Ask around and answers include solitude and a night on the town, a mountain to climb, or a meal to plan a whole week around. With AI slop shunting people to the same oversubscribed sights…`,
+    title: `Copper Retreats After Rally as Demand Concerns Persist`,
+    summary: `Copper edged lower, weighed down by a stronger dollar, expectations of higher US interest rates and concerns over spending on artificial…`,
     body: [
-      `What makes a trip worth taking?  Ask around and answers include solitude and a night on the town, a mountain to climb, or a meal to plan a whole week around.`,
-      `With AI slop shunting people to the same oversubscribed sights and routes, and prices that seem to have no upward bound, taking a chance on travel is risky business.  Justin Ocean, Bloomberg Pursuits Deputy Editor, joins Businessweek Daily with a look at the 27 best places to visit in 2027.`,
+      `Copper edged lower, weighed down by a stronger dollar, expectations of higher US interest rates and concerns over spending on artificial intelligence.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 16, 2026`,
+    date: `Dec 18, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/videos/2026-12-16/27-best-places-in-the-world-to-visit-in-2027-video`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking`,
   },
   {
-    slug: `stock-market-today-stocks-bounce-back-after-two-day-dec-wsj`,
+    slug: `stock-market-today-major-indexes-extend-gains-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market Today: Stocks Bounce Back After Two-Day Decline`,
-    summary: `Tech-heavy Nasdaq reverses recent losses, jumps…`,
+    title: `Stock Market Today: Major Indexes Extend Gains`,
+    summary: `Dow, Nasdaq gain more than 1%; Micron falls after cautious…`,
     body: [
-      `Tech-heavy Nasdaq reverses recent losses, jumps 1.5%`,
+      `Dow, Nasdaq gain more than 1%; Micron falls after cautious guidance`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 16, 2026`,
+    date: `Dec 18, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main`,
   },
   {
-    slug: `law-professor-sues-rogers-for-runaround-from-customer-s-globe-mail`,
+    slug: `beacon-clears-first-hurdle-for-banking-licence-as-it-se-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `Law professor sues Rogers for ‘runaround’ from customer service over broken phone screen`,
-    summary: `Company apologizes, says some of the customer’s calls were made outside of regular hours of…`,
+    title: `Beacon clears first hurdle for banking licence as it seeks to become cross-border bank`,
+    summary: `Fintech startup aims to make it easier for Canadian newcomers to pay family members’ bills…`,
     body: [
-      `Company apologizes, says some of the customer’s calls were made outside of regular hours of operations`,
+      `Fintech startup aims to make it easier for Canadian newcomers to pay family members’ bills abroad`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 16, 2026`,
+    date: `Dec 18, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-law-professor-noel-semple-sues-rogers-customer-service/`,
+    url: `https://www.theglobeandmail.com/business/article-beacon-banking-licence-canadian-cross-border-bank/`,
   },
 ];
 
