@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-21T22:21:21.291Z
+// Last updated: 2026-12-23T20:25:36.935Z
 
 export interface NewsItem {
   slug: string;
@@ -18,56 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `best-of-bloomberg-women-money-power-2026-bloomberg`,
+    slug: `us-stocks-extend-gains-with-tech-shares-leading-markets-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Best of Bloomberg Women, Money & Power 2026`,
-    summary: `Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance. This special Bloomberg program highlights the event's biggest…`,
+    title: `US Stocks Extend Gains With Tech Shares Leading: Markets Wrap`,
+    summary: `Stocks climbed on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest…`,
     body: [
-      `Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance.`,
-      `This special Bloomberg program highlights the event's biggest interviews and panels, as guests debate the future of investing, banking, the role of women as consumers, owners, and CEOs, and the massive reallocation of capital from traditional business to AI.`,
+      `Stocks climbed on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest rates.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 21, 2026`,
+    date: `Dec 22, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/videos/2026-12-21/best-of-bloomberg-women-money-power-2026-video`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates`,
   },
   {
-    slug: `stock-market-today-stocks-extend-winning-streak-to-four-wsj`,
+    slug: `stock-market-today-stocks-tick-up-after-trump-casts-unc-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market Today: Stocks Extend Winning Streak to Four Days`,
-    summary: `Nasdaq advances, but AI jitters…`,
+    title: `Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill`,
+    summary: `PCE inflation comes in slightly higher than…`,
     body: [
-      `Nasdaq advances, but AI jitters persist`,
+      `PCE inflation comes in slightly higher than expected`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 21, 2026`,
+    date: `Dec 23, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main`,
   },
   {
-    slug: `telesat-creditors-set-january-deadline-for-debt-restruc-globe-mail`,
+    slug: `with-too-many-cars-and-not-enough-buyers-stellantiss-wo-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `Telesat, creditors set January deadline for debt restructuring`,
-    summary: `Bondholders agree to defer any enforcement action until after Jan. 18 on US$2-billion of debt that came due in early…`,
+    title: `With too many cars and not enough buyers, Stellantis’s woes reach far beyond Ontario`,
+    summary: `Automaker is about to halt assembly at nine North American plants to tackle oversupply and cut…`,
     body: [
-      `Bondholders agree to defer any enforcement action until after Jan.`,
+      `Automaker is about to halt assembly at nine North American plants to tackle oversupply and cut costs`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 21, 2026`,
+    date: `Dec 23, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-telesat-bondholders-debt-restructuring-deadline-january-2027/`,
+    url: `https://www.theglobeandmail.com/business/article-stellantis-brampton-windsor-auto-plant-jeep-chrysler-fiat/`,
   },
 ];
 
