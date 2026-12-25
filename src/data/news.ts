@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-23T20:25:36.935Z
+// Last updated: 2026-12-25T20:23:13.490Z
 
 export interface NewsItem {
   slug: string;
@@ -18,55 +18,55 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `us-stocks-extend-gains-with-tech-shares-leading-markets-bloomberg`,
+    slug: `russia-reopens-crimea-bridge-to-cars-under-temporary-pl-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `US Stocks Extend Gains With Tech Shares Leading: Markets Wrap`,
-    summary: `Stocks climbed on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest…`,
+    title: `Russia Reopens Crimea Bridge to Cars Under Temporary Plan`,
+    summary: `Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian…`,
     body: [
-      `Stocks climbed on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest rates.`,
+      `Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 22, 2026`,
+    date: `Dec 25, 2026`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates`,
+    url: `https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan`,
   },
   {
-    slug: `stock-market-today-stocks-tick-up-after-trump-casts-unc-wsj`,
+    slug: `the-premium-card-war-is-coming-with-a-steep-price-tag-f-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill`,
-    summary: `PCE inflation comes in slightly higher than…`,
+    title: `The Premium Card War Is Coming With a Steep Price Tag for American Express`,
+    summary: `Card companies have stepped up their courtship of customers willing to pay $500 or more in annual…`,
     body: [
-      `PCE inflation comes in slightly higher than expected`,
+      `Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 23, 2026`,
+    date: `Dec 25, 2026`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main`,
   },
   {
-    slug: `with-too-many-cars-and-not-enough-buyers-stellantiss-wo-globe-mail`,
+    slug: `deal-or-no-deal-carney-will-need-to-sell-canadians-on-p-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `With too many cars and not enough buyers, Stellantis’s woes reach far beyond Ontario`,
-    summary: `Automaker is about to halt assembly at nine North American plants to tackle oversupply and cut…`,
+    title: `Deal or no deal: Carney will need to sell Canadians on possible U.S. trade detente`,
+    summary: `Negotiators face deadline of Jan. 1, when Trump has threatened to increase tariffs on Canadian cars and impose them on auto…`,
     body: [
-      `Automaker is about to halt assembly at nine North American plants to tackle oversupply and cut costs`,
+      `Negotiators face deadline of Jan.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 23, 2026`,
+    date: `Dec 24, 2026`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-stellantis-brampton-windsor-auto-plant-jeep-chrysler-fiat/`,
+    url: `https://www.theglobeandmail.com/business/article-carney-sell-canadians-trade-negotiations-us-trump/`,
   },
 ];
 
