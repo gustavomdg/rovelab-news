@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit by hand. Run: node scripts/fetch-news.mjs
-// Last updated: 2026-12-30T23:48:23.229Z
+// Last updated: 2027-01-01T21:33:55.746Z
 
 export interface NewsItem {
   slug: string;
@@ -18,55 +18,56 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
-    slug: `oil-market-braces-for-2027-surplus-after-a-year-beset-b-bloomberg`,
+    slug: `odd-lots-the-story-of-the-year-that-was-overblown-bloomberg`,
     source: `Bloomberg`,
     sourceUrl: `https://www.bloomberg.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `MARKET`,
-    title: `Oil Market Braces for 2027 Surplus After a Year Beset by Crises`,
-    summary: `As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal…`,
+    title: `Odd Lots: The Story of the Year That Was Overblown`,
+    summary: `What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts…`,
     body: [
-      `As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.`,
+      `What’s the one story that was predicted to be the biggest headline of the year but fizzled out?`,
+      `Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 30, 2026`,
+    date: `Jan 1, 2027`,
     readTime: `2 min read`,
-    url: `https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises`,
+    url: `https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown`,
   },
   {
-    slug: `stock-market-today-stocks-continue-slide-as-investors-d-wsj`,
+    slug: `hometown-banks-across-america-are-hard-pressed-to-find-wsj`,
     source: `Wall Street Journal`,
     sourceUrl: `https://www.wsj.com`,
     flag: `🇺🇸`,
     market: `United States`,
     tag: `ECONOMY`,
-    title: `Stock Market Today: Stocks Continue Slide as Investors Digest Fed Minutes`,
-    summary: `Market was already bracing for more rate increases in…`,
+    title: `Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO`,
+    summary: `Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of…`,
     body: [
-      `Market was already bracing for more rate increases in 2027`,
+      `Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 30, 2026`,
+    date: `Jan 1, 2027`,
     readTime: `2 min read`,
-    url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main`,
+    url: `https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main`,
   },
   {
-    slug: `a-construction-company-becomes-a-tsx-star-as-carney-pus-globe-mail`,
+    slug: `canada-can-forget-about-a-balanced-trade-deal-under-tru-globe-mail`,
     source: `The Globe and Mail`,
     sourceUrl: `https://www.theglobeandmail.com`,
     flag: `🇨🇦`,
     market: `Canada`,
     tag: `ECONOMY`,
-    title: `A construction company becomes a TSX star as Carney pushes nation building`,
-    summary: `Bird’s building division has expanded into defence sector manufacturing facilities, data centres and complex social…`,
+    title: `Canada can forget about a balanced trade deal under Trump`,
+    summary: `President’s end-of-the-year duty announcements show the trade war is far from over, and a deal will require tough decisions by the Carney…`,
     body: [
-      `Bird’s building division has expanded into defence sector manufacturing facilities, data centres and complex social infrastructure`,
+      `President’s end-of-the-year duty announcements show the trade war is far from over, and a deal will require tough decisions by the Carney government`,
       `For furniture and home goods brands operating across Canada and the United States, these macro developments shape the cost environment, consumer confidence, and import logistics — all key inputs heading into the next buying cycle.`,
     ],
-    date: `Dec 29, 2026`,
+    date: `Jan 1, 2027`,
     readTime: `2 min read`,
-    url: `https://www.theglobeandmail.com/business/article-bird-construction-tsx-star-carney-pushes-nation-building/`,
+    url: `https://www.theglobeandmail.com/business/commentary/article-canada-can-forget-about-a-balanced-trade-deal-under-trump/`,
   },
 ];
 
